@@ -1034,7 +1034,7 @@ protected:
         return values;
     }
 
-    int quint64Value() const
+    quint64 quint64Value() const
     {
         return QMailStoreSql::extractValue<quint64>(arg.valueList.first());
     }
